@@ -62,7 +62,6 @@ def recommend_task():
             print("No high-priority tasks available for recommendation.")
     else:
         print("No tasks available for recommendations.")
-4
 
 # Main menu
 while True:
@@ -95,6 +94,6 @@ while True:
     elif choice == "5":
         print("Goodbye!")
         break
-
+        
     else:
         print("Invalid option. Please select a valid option.")
